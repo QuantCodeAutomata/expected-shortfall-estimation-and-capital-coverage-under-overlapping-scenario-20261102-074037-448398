@@ -1,0 +1,72 @@
+2026-11-02 08:44:54,467 INFO === Loading risk factors ===
+2026-11-02 08:44:54,555 INFO FRED SOFR: 1935 rows, 2018-04-03–2025-12-31
+2026-11-02 08:44:54,571 INFO Loaded 'SOFR': 2021 daily return obs, 2018-04-04–2025-12-31
+2026-11-02 08:44:54,678 INFO FRED DGS1MO: 4001 rows, 2010-01-04–2025-12-31
+2026-11-02 08:44:54,712 INFO Loaded 'US 1M Bill': 4172 daily return obs, 2010-01-05–2025-12-31
+2026-11-02 08:44:54,776 INFO FRED DGS2: 4001 rows, 2010-01-04–2025-12-31
+2026-11-02 08:44:54,809 INFO Loaded 'US 2Y Note': 4172 daily return obs, 2010-01-05–2025-12-31
+2026-11-02 08:44:54,878 INFO FRED DGS10: 4001 rows, 2010-01-04–2025-12-31
+2026-11-02 08:44:54,910 INFO Loaded 'US 10Y Note': 4172 daily return obs, 2010-01-05–2025-12-31
+2026-11-02 08:44:54,910 WARNING Bundesbank reader failed (data_source='bundesbank' is not implemented); using FRED monthly proxy
+2026-11-02 08:44:55,009 INFO FRED DE 10Y Bund (monthly forward-filled): 4153 rows
+2026-11-02 08:44:55,009 INFO Loaded 'DE 10Y Bund': 4152 daily return obs, 2010-02-02–2025-12-31
+2026-11-02 08:44:55,295 INFO Yahoo XTC5.MI: 3078 rows, 2010-01-04–2025-12-30
+2026-11-02 08:44:55,295 INFO Loaded 'iTraxx ETF (XTC5)': 3077 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:44:55,459 INFO Yahoo ^GSPC: 4023 rows, 2010-01-04–2025-12-30
+2026-11-02 08:44:55,460 INFO Loaded 'S&P 500': 4022 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:44:55,605 INFO Yahoo ^VIX: 4023 rows, 2010-01-04–2025-12-30
+2026-11-02 08:44:55,605 INFO Loaded 'VIX': 4022 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:44:55,749 INFO Yahoo EURUSD=X: 4163 rows, 2010-01-04–2025-12-30
+2026-11-02 08:44:55,750 INFO Loaded 'EUR/USD': 4162 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:44:55,904 INFO Yahoo JPY=X: 4163 rows, 2010-01-04–2025-12-30
+2026-11-02 08:44:55,904 INFO Loaded 'USD/JPY': 4162 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:44:56,078 INFO Yahoo BZ=F: 3992 rows, 2010-01-04–2025-12-30
+2026-11-02 08:44:56,079 INFO Loaded 'Brent Oil': 3991 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:44:56,212 INFO Yahoo GC=F: 4023 rows, 2010-01-04–2025-12-30
+2026-11-02 08:44:56,213 INFO Loaded 'Gold': 4022 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:44:56,213 INFO === Risk factors: non-overlapping ===
+2026-11-02 08:44:56,213 INFO   RF 'SOFR' (nonoverlap): 2021 obs → 1772 windows
+2026-11-02 08:44:56,221 INFO   RF 'US 1M Bill' (nonoverlap): 4172 obs → 3923 windows
+2026-11-02 08:44:56,233 INFO   RF 'US 2Y Note' (nonoverlap): 4172 obs → 3923 windows
+2026-11-02 08:44:56,242 INFO   RF 'US 10Y Note' (nonoverlap): 4172 obs → 3923 windows
+2026-11-02 08:44:56,250 INFO   RF 'DE 10Y Bund' (nonoverlap): 4152 obs → 3903 windows
+2026-11-02 08:44:56,259 INFO   RF 'iTraxx ETF (XTC5)' (nonoverlap): 3077 obs → 2828 windows
+2026-11-02 08:44:56,266 INFO   RF 'S&P 500' (nonoverlap): 4022 obs → 3773 windows
+2026-11-02 08:44:56,306 INFO   RF 'VIX' (nonoverlap): 4022 obs → 3773 windows
+2026-11-02 08:44:56,315 INFO   RF 'EUR/USD' (nonoverlap): 4162 obs → 3913 windows
+2026-11-02 08:44:56,324 INFO   RF 'USD/JPY' (nonoverlap): 4162 obs → 3913 windows
+2026-11-02 08:44:56,333 INFO   RF 'Brent Oil' (nonoverlap): 3991 obs → 3742 windows
+2026-11-02 08:44:56,341 INFO   RF 'Gold' (nonoverlap): 4022 obs → 3773 windows
+2026-11-02 08:44:56,402 INFO === Risk factors: overlapping ===
+2026-11-02 08:44:56,402 INFO   RF 'SOFR' (overlap): 2012 obs → 1763 windows
+2026-11-02 08:44:56,411 INFO   RF 'US 1M Bill' (overlap): 4163 obs → 3914 windows
+2026-11-02 08:44:56,422 INFO   RF 'US 2Y Note' (overlap): 4163 obs → 3914 windows
+2026-11-02 08:44:56,430 INFO   RF 'US 10Y Note' (overlap): 4163 obs → 3914 windows
+2026-11-02 08:44:56,438 INFO   RF 'DE 10Y Bund' (overlap): 4143 obs → 3894 windows
+2026-11-02 08:44:56,446 INFO   RF 'iTraxx ETF (XTC5)' (overlap): 3068 obs → 2819 windows
+2026-11-02 08:44:56,501 INFO   RF 'S&P 500' (overlap): 4013 obs → 3764 windows
+2026-11-02 08:44:56,509 INFO   RF 'VIX' (overlap): 4013 obs → 3764 windows
+2026-11-02 08:44:56,517 INFO   RF 'EUR/USD' (overlap): 4153 obs → 3904 windows
+2026-11-02 08:44:56,526 INFO   RF 'USD/JPY' (overlap): 4153 obs → 3904 windows
+2026-11-02 08:44:56,538 INFO   RF 'Brent Oil' (overlap): 3982 obs → 3733 windows
+2026-11-02 08:44:56,546 INFO   RF 'Gold' (overlap): 4013 obs → 3764 windows
+2026-11-02 08:44:56,605 INFO === Loading Fama-French portfolios ===
+2026-11-02 08:44:56,605 INFO Downloading Fama-French 100 portfolios...
+2026-11-02 08:44:57,801 INFO Dropped Fama-French portfolio: ME9 BM10
+2026-11-02 08:44:57,801 INFO Fama-French portfolios: 99 cols, 4024 rows, 2010-01-04–2025-12-31
+2026-11-02 08:44:57,818 INFO === FF portfolios: non-overlapping ===
+2026-11-02 08:44:59,218 INFO   FF portfolios (nonoverlap): processed 99 columns
+2026-11-02 08:44:59,219 INFO === FF portfolios: overlapping ===
+2026-11-02 08:45:00,838 INFO   FF portfolios (overlap): processed 99 columns
+2026-11-02 08:45:00,849 INFO Saved results/exp3_ratio_nonoverlap.csv  (666 rows)
+2026-11-02 08:45:00,849 INFO Saved results/exp3_ratio_overlap.csv  (666 rows)
+2026-11-02 08:45:01,909 INFO Saved results/exp3_ratio_risk_factors.png
+2026-11-02 08:45:02,300 INFO Saved results/exp3_ratio_ff_portfolios.png
+2026-11-02 08:45:02,301 INFO === S&P 500 sample mean ratios (non-overlapping) ===
+2026-11-02 08:45:02,301 INFO   #1: mean=0.9231  q025=0.8376
+2026-11-02 08:45:02,301 INFO   #2: mean=0.9330  q025=0.8510
+2026-11-02 08:45:02,301 INFO   #3: mean=0.9573  q025=0.8809
+2026-11-02 08:45:02,301 INFO   #4: mean=0.9654  q025=0.8900
+2026-11-02 08:45:02,301 INFO   #5: mean=0.9782  q025=0.9013
+2026-11-02 08:45:02,301 INFO   #6: mean=0.9864  q025=0.9087
+2026-11-02 08:45:02,301 INFO Exp3 completed in 0.1 min

@@ -1,0 +1,374 @@
+2026-11-02 08:42:21,088 INFO Starting exp2 – rolling capital coverage analysis
+2026-11-02 08:42:21,088 INFO === Loading risk factors ===
+2026-11-02 08:42:21,182 INFO FRED SOFR: 1935 rows, 2018-04-03–2025-12-31
+2026-11-02 08:42:21,199 INFO Loaded 'SOFR': 2021 daily return obs, 2018-04-04–2025-12-31
+2026-11-02 08:42:21,385 INFO FRED DGS1MO: 4001 rows, 2010-01-04–2025-12-31
+2026-11-02 08:42:21,417 INFO Loaded 'US 1M Bill': 4172 daily return obs, 2010-01-05–2025-12-31
+2026-11-02 08:42:21,498 INFO FRED DGS2: 4001 rows, 2010-01-04–2025-12-31
+2026-11-02 08:42:21,531 INFO Loaded 'US 2Y Note': 4172 daily return obs, 2010-01-05–2025-12-31
+2026-11-02 08:42:21,602 INFO FRED DGS10: 4001 rows, 2010-01-04–2025-12-31
+2026-11-02 08:42:21,634 INFO Loaded 'US 10Y Note': 4172 daily return obs, 2010-01-05–2025-12-31
+2026-11-02 08:42:21,635 WARNING Bundesbank reader failed (data_source='bundesbank' is not implemented); using FRED monthly proxy
+2026-11-02 08:42:21,712 INFO FRED DE 10Y Bund (monthly forward-filled): 4153 rows
+2026-11-02 08:42:21,713 INFO Loaded 'DE 10Y Bund': 4152 daily return obs, 2010-02-02–2025-12-31
+2026-11-02 08:42:21,958 INFO Yahoo XTC5.MI: 3078 rows, 2010-01-04–2025-12-30
+2026-11-02 08:42:21,959 INFO Loaded 'iTraxx ETF (XTC5)': 3077 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:42:22,115 INFO Yahoo ^GSPC: 4023 rows, 2010-01-04–2025-12-30
+2026-11-02 08:42:22,116 INFO Loaded 'S&P 500': 4022 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:42:22,251 INFO Yahoo ^VIX: 4023 rows, 2010-01-04–2025-12-30
+2026-11-02 08:42:22,252 INFO Loaded 'VIX': 4022 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:42:22,418 INFO Yahoo EURUSD=X: 4163 rows, 2010-01-04–2025-12-30
+2026-11-02 08:42:22,418 INFO Loaded 'EUR/USD': 4162 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:42:22,573 INFO Yahoo JPY=X: 4163 rows, 2010-01-04–2025-12-30
+2026-11-02 08:42:22,574 INFO Loaded 'USD/JPY': 4162 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:42:22,717 INFO Yahoo BZ=F: 3992 rows, 2010-01-04–2025-12-30
+2026-11-02 08:42:22,718 INFO Loaded 'Brent Oil': 3991 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:42:22,832 INFO Yahoo GC=F: 4023 rows, 2010-01-04–2025-12-30
+2026-11-02 08:42:22,832 INFO Loaded 'Gold': 4022 daily return obs, 2010-01-05–2025-12-30
+2026-11-02 08:42:22,832 INFO --- Risk factor: 'SOFR' (return_type=absolute) ---
+2026-11-02 08:42:22,861 INFO 'SOFR' [nonoverlap]: n_obs=1771 | CT: es1=0.1638  es2=0.1598  es3=0.1462  es4=0.1438  es5=0.1376  es6=0.1356  var=0.1714
+2026-11-02 08:42:22,907 INFO 'SOFR' [overlap]: n_obs=1753 | CT: es1=0.1794  es2=0.1746  es3=0.1500  es4=0.1474  es5=0.1424  es6=0.1406  var=0.2092
+2026-11-02 08:42:22,907 INFO --- Risk factor: 'US 1M Bill' (return_type=absolute) ---
+2026-11-02 08:42:22,937 INFO 'US 1M Bill' [nonoverlap]: n_obs=3922 | CT: es1=0.0726  es2=0.0706  es3=0.0658  es4=0.0644  es5=0.0620  es6=0.0608  var=0.0648
+2026-11-02 08:42:23,019 INFO 'US 1M Bill' [overlap]: n_obs=3904 | CT: es1=0.1844  es2=0.1822  es3=0.1770  es4=0.1754  es5=0.1730  es6=0.1714  var=0.1696
+2026-11-02 08:42:23,021 INFO --- Risk factor: 'US 2Y Note' (return_type=absolute) ---
+2026-11-02 08:42:23,038 INFO 'US 2Y Note' [nonoverlap]: n_obs=3922 | CT: es1=0.0544  es2=0.0530  es3=0.0490  es4=0.0480  es5=0.0462  es6=0.0452  var=0.0472
+2026-11-02 08:42:23,116 INFO 'US 2Y Note' [overlap]: n_obs=3904 | CT: es1=0.1118  es2=0.1102  es3=0.1060  es4=0.1050  es5=0.1028  es6=0.1016  var=0.1042
+2026-11-02 08:42:23,117 INFO --- Risk factor: 'US 10Y Note' (return_type=absolute) ---
+2026-11-02 08:42:23,132 INFO 'US 10Y Note' [nonoverlap]: n_obs=3922 | CT: es1=0.0366  es2=0.0354  es3=0.0324  es4=0.0316  es5=0.0300  es6=0.0292  var=0.0312
+2026-11-02 08:42:23,202 INFO 'US 10Y Note' [overlap]: n_obs=3904 | CT: es1=0.0756  es2=0.0742  es3=0.0704  es4=0.0692  es5=0.0674  es6=0.0662  var=0.0664
+2026-11-02 08:42:23,202 INFO --- Risk factor: 'DE 10Y Bund' (return_type=absolute) ---
+2026-11-02 08:42:23,226 INFO 'DE 10Y Bund' [nonoverlap]: n_obs=3902 | CT: es1=0.1098  es2=0.1062  es3=0.0858  es4=0.0826  es5=0.0736  es6=0.0712  var=0.1428
+2026-11-02 08:42:23,305 INFO 'DE 10Y Bund' [overlap]: n_obs=3884 | CT: es1=0.1042  es2=0.1040  es3=0.1036  es4=0.1034  es5=0.1034  es6=0.1032  var=0.1026
+2026-11-02 08:42:23,305 INFO --- Risk factor: 'iTraxx ETF (XTC5)' (return_type=relative) ---
+2026-11-02 08:42:23,324 INFO 'iTraxx ETF (XTC5)' [nonoverlap]: n_obs=2827 | CT: es1=0.0467  es2=0.0455  es3=0.0417  es4=0.0407  es5=0.0389  es6=0.0381  var=0.0389
+2026-11-02 08:42:23,358 INFO 'iTraxx ETF (XTC5)' [overlap]: n_obs=2809 | CT: es1=0.0889  es2=0.0873  es3=0.0835  es4=0.0825  es5=0.0805  es6=0.0793  var=0.0801
+2026-11-02 08:42:23,358 INFO --- Risk factor: 'S&P 500' (return_type=relative) ---
+2026-11-02 08:42:23,412 INFO 'S&P 500' [nonoverlap]: n_obs=3772 | CT: es1=0.0449  es2=0.0437  es3=0.0411  es4=0.0401  es5=0.0389  es6=0.0379  var=0.0365
+2026-11-02 08:42:23,434 INFO 'S&P 500' [overlap]: n_obs=3754 | CT: es1=0.0884  es2=0.0870  es3=0.0844  es4=0.0834  es5=0.0822  es6=0.0812  var=0.0790
+2026-11-02 08:42:23,434 INFO --- Risk factor: 'VIX' (return_type=relative) ---
+2026-11-02 08:42:23,445 INFO 'VIX' [nonoverlap]: n_obs=3772 | CT: es1=0.0325  es2=0.0313  es3=0.0287  es4=0.0279  es5=0.0267  es6=0.0259  var=0.0273
+2026-11-02 08:42:23,509 INFO 'VIX' [overlap]: n_obs=3754 | CT: es1=0.0405  es2=0.0393  es3=0.0367  es4=0.0359  es5=0.0349  es6=0.0341  var=0.0333
+2026-11-02 08:42:23,509 INFO --- Risk factor: 'EUR/USD' (return_type=relative) ---
+2026-11-02 08:42:23,521 INFO 'EUR/USD' [nonoverlap]: n_obs=3912 | CT: es1=0.0330  es2=0.0320  es3=0.0288  es4=0.0280  es5=0.0266  es6=0.0260  var=0.0294
+2026-11-02 08:42:23,545 INFO 'EUR/USD' [overlap]: n_obs=3894 | CT: es1=0.0678  es2=0.0668  es3=0.0642  es4=0.0634  es5=0.0622  es6=0.0614  var=0.0598
+2026-11-02 08:42:23,545 INFO --- Risk factor: 'USD/JPY' (return_type=relative) ---
+2026-11-02 08:42:23,606 INFO 'USD/JPY' [nonoverlap]: n_obs=3912 | CT: es1=0.0406  es2=0.0394  es3=0.0362  es4=0.0354  es5=0.0338  es6=0.0330  var=0.0354
+2026-11-02 08:42:23,623 INFO 'USD/JPY' [overlap]: n_obs=3894 | CT: es1=0.0636  es2=0.0626  es3=0.0600  es4=0.0592  es5=0.0580  es6=0.0572  var=0.0578
+2026-11-02 08:42:23,623 INFO --- Risk factor: 'Brent Oil' (return_type=relative) ---
+2026-11-02 08:42:23,636 INFO 'Brent Oil' [nonoverlap]: n_obs=3741 | CT: es1=0.0399  es2=0.0387  es3=0.0357  es4=0.0349  es5=0.0333  es6=0.0323  var=0.0351
+2026-11-02 08:42:23,706 INFO 'Brent Oil' [overlap]: n_obs=3723 | CT: es1=0.0828  es2=0.0814  es3=0.0786  es4=0.0776  es5=0.0762  es6=0.0752  var=0.0736
+2026-11-02 08:42:23,706 INFO --- Risk factor: 'Gold' (return_type=relative) ---
+2026-11-02 08:42:23,718 INFO 'Gold' [nonoverlap]: n_obs=3772 | CT: es1=0.0371  es2=0.0361  es3=0.0337  es4=0.0329  es5=0.0317  es6=0.0311  var=0.0319
+2026-11-02 08:42:23,735 INFO 'Gold' [overlap]: n_obs=3754 | CT: es1=0.0600  es2=0.0590  es3=0.0570  es4=0.0562  es5=0.0552  es6=0.0546  var=0.0542
+2026-11-02 08:42:23,736 INFO === Loading Fama-French portfolios ===
+2026-11-02 08:42:23,736 INFO Downloading Fama-French 100 portfolios...
+2026-11-02 08:42:24,939 INFO Dropped Fama-French portfolio: ME9 BM10
+2026-11-02 08:42:24,939 INFO Fama-French portfolios: 99 cols, 4024 rows, 2010-01-04–2025-12-31
+2026-11-02 08:42:24,957 INFO --- FF portfolio: 'SMALL LoBM' ---
+2026-11-02 08:42:24,969 INFO 'SMALL LoBM' [nonoverlap]: n_obs=3774 | CT: es1=0.0387  es2=0.0377  es3=0.0349  es4=0.0341  es5=0.0327  es6=0.0319  var=0.0317
+2026-11-02 08:42:24,994 INFO 'SMALL LoBM' [overlap]: n_obs=3756 | CT: es1=0.0774  es2=0.0762  es3=0.0742  es4=0.0734  es5=0.0724  es6=0.0718  var=0.0678
+2026-11-02 08:42:24,994 INFO --- FF portfolio: 'ME1 BM2' ---
+2026-11-02 08:42:25,014 INFO 'ME1 BM2' [nonoverlap]: n_obs=3774 | CT: es1=0.0357  es2=0.0345  es3=0.0319  es4=0.0311  es5=0.0297  es6=0.0291  var=0.0293
+2026-11-02 08:42:25,036 INFO 'ME1 BM2' [overlap]: n_obs=3756 | CT: es1=0.0778  es2=0.0768  es3=0.0748  es4=0.0740  es5=0.0730  es6=0.0724  var=0.0704
+2026-11-02 08:42:25,036 INFO --- FF portfolio: 'ME1 BM3' ---
+2026-11-02 08:42:25,049 INFO 'ME1 BM3' [nonoverlap]: n_obs=3774 | CT: es1=0.0379  es2=0.0369  es3=0.0339  es4=0.0331  es5=0.0317  es6=0.0309  var=0.0339
+2026-11-02 08:42:25,108 INFO 'ME1 BM3' [overlap]: n_obs=3756 | CT: es1=0.0768  es2=0.0756  es3=0.0732  es4=0.0724  es5=0.0714  es6=0.0704  var=0.0692
+2026-11-02 08:42:25,109 INFO --- FF portfolio: 'ME1 BM4' ---
+2026-11-02 08:42:25,121 INFO 'ME1 BM4' [nonoverlap]: n_obs=3774 | CT: es1=0.0391  es2=0.0381  es3=0.0353  es4=0.0345  es5=0.0331  es6=0.0323  var=0.0329
+2026-11-02 08:42:25,144 INFO 'ME1 BM4' [overlap]: n_obs=3756 | CT: es1=0.0806  es2=0.0792  es3=0.0768  es4=0.0760  es5=0.0750  es6=0.0740  var=0.0708
+2026-11-02 08:42:25,144 INFO --- FF portfolio: 'ME1 BM5' ---
+2026-11-02 08:42:25,203 INFO 'ME1 BM5' [nonoverlap]: n_obs=3774 | CT: es1=0.0379  es2=0.0367  es3=0.0335  es4=0.0327  es5=0.0311  es6=0.0301  var=0.0323
+2026-11-02 08:42:25,221 INFO 'ME1 BM5' [overlap]: n_obs=3756 | CT: es1=0.0736  es2=0.0724  es3=0.0700  es4=0.0692  es5=0.0682  es6=0.0674  var=0.0642
+2026-11-02 08:42:25,221 INFO --- FF portfolio: 'ME1 BM6' ---
+2026-11-02 08:42:25,234 INFO 'ME1 BM6' [nonoverlap]: n_obs=3774 | CT: es1=0.0411  es2=0.0401  es3=0.0373  es4=0.0365  es5=0.0353  es6=0.0345  var=0.0349
+2026-11-02 08:42:25,304 INFO 'ME1 BM6' [overlap]: n_obs=3756 | CT: es1=0.0796  es2=0.0786  es3=0.0764  es4=0.0756  es5=0.0748  es6=0.0740  var=0.0712
+2026-11-02 08:42:25,304 INFO --- FF portfolio: 'ME1 BM7' ---
+2026-11-02 08:42:25,317 INFO 'ME1 BM7' [nonoverlap]: n_obs=3774 | CT: es1=0.0421  es2=0.0409  es3=0.0379  es4=0.0371  es5=0.0355  es6=0.0347  var=0.0351
+2026-11-02 08:42:25,338 INFO 'ME1 BM7' [overlap]: n_obs=3756 | CT: es1=0.0942  es2=0.0932  es3=0.0906  es4=0.0898  es5=0.0886  es6=0.0878  var=0.0876
+2026-11-02 08:42:25,339 INFO --- FF portfolio: 'ME1 BM8' ---
+2026-11-02 08:42:25,402 INFO 'ME1 BM8' [nonoverlap]: n_obs=3774 | CT: es1=0.0425  es2=0.0411  es3=0.0377  es4=0.0367  es5=0.0351  es6=0.0341  var=0.0353
+2026-11-02 08:42:25,423 INFO 'ME1 BM8' [overlap]: n_obs=3756 | CT: es1=0.0942  es2=0.0930  es3=0.0902  es4=0.0894  es5=0.0880  es6=0.0872  var=0.0866
+2026-11-02 08:42:25,423 INFO --- FF portfolio: 'ME1 BM9' ---
+2026-11-02 08:42:25,436 INFO 'ME1 BM9' [nonoverlap]: n_obs=3774 | CT: es1=0.0409  es2=0.0397  es3=0.0361  es4=0.0351  es5=0.0333  es6=0.0325  var=0.0341
+2026-11-02 08:42:25,507 INFO 'ME1 BM9' [overlap]: n_obs=3756 | CT: es1=0.1008  es2=0.0996  es3=0.0970  es4=0.0962  es5=0.0950  es6=0.0940  var=0.0908
+2026-11-02 08:42:25,507 INFO --- FF portfolio: 'SMALL HiBM' ---
+2026-11-02 08:42:25,520 INFO 'SMALL HiBM' [nonoverlap]: n_obs=3774 | CT: es1=0.0419  es2=0.0407  es3=0.0373  es4=0.0363  es5=0.0345  es6=0.0337  var=0.0349
+2026-11-02 08:42:25,540 INFO 'SMALL HiBM' [overlap]: n_obs=3756 | CT: es1=0.0876  es2=0.0862  es3=0.0832  es4=0.0824  es5=0.0810  es6=0.0800  var=0.0794
+2026-11-02 08:42:25,540 INFO --- FF portfolio: 'ME2 BM1' ---
+2026-11-02 08:42:25,605 INFO 'ME2 BM1' [nonoverlap]: n_obs=3774 | CT: es1=0.0437  es2=0.0423  es3=0.0385  es4=0.0373  es5=0.0355  es6=0.0345  var=0.0369
+2026-11-02 08:42:25,629 INFO 'ME2 BM1' [overlap]: n_obs=3756 | CT: es1=0.0912  es2=0.0898  es3=0.0870  es4=0.0862  es5=0.0848  es6=0.0838  var=0.0814
+2026-11-02 08:42:25,629 INFO --- FF portfolio: 'ME2 BM2' ---
+2026-11-02 08:42:25,642 INFO 'ME2 BM2' [nonoverlap]: n_obs=3774 | CT: es1=0.0367  es2=0.0355  es3=0.0323  es4=0.0313  es5=0.0297  es6=0.0289  var=0.0309
+2026-11-02 08:42:25,708 INFO 'ME2 BM2' [overlap]: n_obs=3756 | CT: es1=0.0810  es2=0.0796  es3=0.0768  es4=0.0760  es5=0.0746  es6=0.0736  var=0.0720
+2026-11-02 08:42:25,708 INFO --- FF portfolio: 'ME2 BM3' ---
+2026-11-02 08:42:25,723 INFO 'ME2 BM3' [nonoverlap]: n_obs=3774 | CT: es1=0.0393  es2=0.0381  es3=0.0355  es4=0.0347  es5=0.0333  es6=0.0325  var=0.0319
+2026-11-02 08:42:25,742 INFO 'ME2 BM3' [overlap]: n_obs=3756 | CT: es1=0.0830  es2=0.0816  es3=0.0792  es4=0.0782  es5=0.0770  es6=0.0762  var=0.0734
+2026-11-02 08:42:25,743 INFO --- FF portfolio: 'ME2 BM4' ---
+2026-11-02 08:42:25,802 INFO 'ME2 BM4' [nonoverlap]: n_obs=3774 | CT: es1=0.0387  es2=0.0377  es3=0.0349  es4=0.0341  es5=0.0327  es6=0.0319  var=0.0317
+2026-11-02 08:42:25,821 INFO 'ME2 BM4' [overlap]: n_obs=3756 | CT: es1=0.0804  es2=0.0792  es3=0.0768  es4=0.0760  es5=0.0748  es6=0.0740  var=0.0728
+2026-11-02 08:42:25,821 INFO --- FF portfolio: 'ME2 BM5' ---
+2026-11-02 08:42:25,834 INFO 'ME2 BM5' [nonoverlap]: n_obs=3774 | CT: es1=0.0411  es2=0.0399  es3=0.0369  es4=0.0359  es5=0.0343  es6=0.0335  var=0.0333
+2026-11-02 08:42:25,904 INFO 'ME2 BM5' [overlap]: n_obs=3756 | CT: es1=0.0838  es2=0.0826  es3=0.0802  es4=0.0794  es5=0.0780  es6=0.0772  var=0.0766
+2026-11-02 08:42:25,904 INFO --- FF portfolio: 'ME2 BM6' ---
+2026-11-02 08:42:25,917 INFO 'ME2 BM6' [nonoverlap]: n_obs=3774 | CT: es1=0.0411  es2=0.0399  es3=0.0369  es4=0.0359  es5=0.0345  es6=0.0337  var=0.0345
+2026-11-02 08:42:25,937 INFO 'ME2 BM6' [overlap]: n_obs=3756 | CT: es1=0.0856  es2=0.0844  es3=0.0818  es4=0.0808  es5=0.0796  es6=0.0786  var=0.0764
+2026-11-02 08:42:25,938 INFO --- FF portfolio: 'ME2 BM7' ---
+2026-11-02 08:42:26,000 INFO 'ME2 BM7' [nonoverlap]: n_obs=3774 | CT: es1=0.0397  es2=0.0387  es3=0.0359  es4=0.0349  es5=0.0335  es6=0.0329  var=0.0333
+2026-11-02 08:42:26,021 INFO 'ME2 BM7' [overlap]: n_obs=3756 | CT: es1=0.0868  es2=0.0854  es3=0.0830  es4=0.0822  es5=0.0810  es6=0.0802  var=0.0786
+2026-11-02 08:42:26,021 INFO --- FF portfolio: 'ME2 BM8' ---
+2026-11-02 08:42:26,034 INFO 'ME2 BM8' [nonoverlap]: n_obs=3774 | CT: es1=0.0409  es2=0.0395  es3=0.0365  es4=0.0357  es5=0.0341  es6=0.0331  var=0.0329
+2026-11-02 08:42:26,105 INFO 'ME2 BM8' [overlap]: n_obs=3756 | CT: es1=0.0950  es2=0.0936  es3=0.0904  es4=0.0894  es5=0.0880  es6=0.0870  var=0.0854
+2026-11-02 08:42:26,105 INFO --- FF portfolio: 'ME2 BM9' ---
+2026-11-02 08:42:26,117 INFO 'ME2 BM9' [nonoverlap]: n_obs=3774 | CT: es1=0.0383  es2=0.0371  es3=0.0343  es4=0.0335  es5=0.0319  es6=0.0313  var=0.0335
+2026-11-02 08:42:26,138 INFO 'ME2 BM9' [overlap]: n_obs=3756 | CT: es1=0.0882  es2=0.0868  es3=0.0844  es4=0.0834  es5=0.0824  es6=0.0814  var=0.0784
+2026-11-02 08:42:26,138 INFO --- FF portfolio: 'ME2 BM10' ---
+2026-11-02 08:42:26,152 INFO 'ME2 BM10' [nonoverlap]: n_obs=3774 | CT: es1=0.0441  es2=0.0429  es3=0.0393  es4=0.0385  es5=0.0367  es6=0.0359  var=0.0377
+2026-11-02 08:42:26,216 INFO 'ME2 BM10' [overlap]: n_obs=3756 | CT: es1=0.0736  es2=0.0724  es3=0.0704  es4=0.0696  es5=0.0686  es6=0.0678  var=0.0658
+2026-11-02 08:42:26,216 INFO --- FF portfolio: 'ME3 BM1' ---
+2026-11-02 08:42:26,231 INFO 'ME3 BM1' [nonoverlap]: n_obs=3774 | CT: es1=0.0393  es2=0.0381  es3=0.0349  es4=0.0341  es5=0.0325  es6=0.0317  var=0.0327
+2026-11-02 08:42:26,303 INFO 'ME3 BM1' [overlap]: n_obs=3756 | CT: es1=0.0770  es2=0.0758  es3=0.0734  es4=0.0726  es5=0.0716  es6=0.0708  var=0.0684
+2026-11-02 08:42:26,303 INFO --- FF portfolio: 'ME3 BM2' ---
+2026-11-02 08:42:26,319 INFO 'ME3 BM2' [nonoverlap]: n_obs=3774 | CT: es1=0.0421  es2=0.0411  es3=0.0379  es4=0.0371  es5=0.0355  es6=0.0347  var=0.0357
+2026-11-02 08:42:26,340 INFO 'ME3 BM2' [overlap]: n_obs=3756 | CT: es1=0.0894  es2=0.0880  es3=0.0848  es4=0.0838  es5=0.0824  es6=0.0814  var=0.0808
+2026-11-02 08:42:26,341 INFO --- FF portfolio: 'ME3 BM3' ---
+2026-11-02 08:42:26,405 INFO 'ME3 BM3' [nonoverlap]: n_obs=3774 | CT: es1=0.0413  es2=0.0401  es3=0.0369  es4=0.0361  es5=0.0345  es6=0.0337  var=0.0353
+2026-11-02 08:42:26,435 INFO 'ME3 BM3' [overlap]: n_obs=3756 | CT: es1=0.0862  es2=0.0850  es3=0.0824  es4=0.0816  es5=0.0802  es6=0.0794  var=0.0784
+2026-11-02 08:42:26,435 INFO --- FF portfolio: 'ME3 BM4' ---
+2026-11-02 08:42:26,449 INFO 'ME3 BM4' [nonoverlap]: n_obs=3774 | CT: es1=0.0391  es2=0.0381  es3=0.0351  es4=0.0343  es5=0.0329  es6=0.0321  var=0.0331
+2026-11-02 08:42:26,513 INFO 'ME3 BM4' [overlap]: n_obs=3756 | CT: es1=0.0814  es2=0.0802  es3=0.0778  es4=0.0770  es5=0.0760  es6=0.0752  var=0.0728
+2026-11-02 08:42:26,514 INFO --- FF portfolio: 'ME3 BM5' ---
+2026-11-02 08:42:26,528 INFO 'ME3 BM5' [nonoverlap]: n_obs=3774 | CT: es1=0.0399  es2=0.0389  es3=0.0361  es4=0.0353  es5=0.0339  es6=0.0331  var=0.0333
+2026-11-02 08:42:26,553 INFO 'ME3 BM5' [overlap]: n_obs=3756 | CT: es1=0.0902  es2=0.0888  es3=0.0856  es4=0.0848  es5=0.0832  es6=0.0822  var=0.0828
+2026-11-02 08:42:26,553 INFO --- FF portfolio: 'ME3 BM6' ---
+2026-11-02 08:42:26,611 INFO 'ME3 BM6' [nonoverlap]: n_obs=3774 | CT: es1=0.0423  es2=0.0411  es3=0.0373  es4=0.0363  es5=0.0345  es6=0.0335  var=0.0355
+2026-11-02 08:42:26,632 INFO 'ME3 BM6' [overlap]: n_obs=3756 | CT: es1=0.0874  es2=0.0862  es3=0.0836  es4=0.0826  es5=0.0814  es6=0.0806  var=0.0786
+2026-11-02 08:42:26,632 INFO --- FF portfolio: 'ME3 BM7' ---
+2026-11-02 08:42:26,645 INFO 'ME3 BM7' [nonoverlap]: n_obs=3774 | CT: es1=0.0381  es2=0.0369  es3=0.0335  es4=0.0327  es5=0.0309  es6=0.0301  var=0.0321
+2026-11-02 08:42:26,720 INFO 'ME3 BM7' [overlap]: n_obs=3756 | CT: es1=0.0902  es2=0.0890  es3=0.0864  es4=0.0854  es5=0.0842  es6=0.0834  var=0.0814
+2026-11-02 08:42:26,721 INFO --- FF portfolio: 'ME3 BM8' ---
+2026-11-02 08:42:26,733 INFO 'ME3 BM8' [nonoverlap]: n_obs=3774 | CT: es1=0.0383  es2=0.0369  es3=0.0339  es4=0.0329  es5=0.0315  es6=0.0305  var=0.0305
+2026-11-02 08:42:26,806 INFO 'ME3 BM8' [overlap]: n_obs=3756 | CT: es1=0.0892  es2=0.0878  es3=0.0848  es4=0.0838  es5=0.0824  es6=0.0814  var=0.0792
+2026-11-02 08:42:26,806 INFO --- FF portfolio: 'ME3 BM9' ---
+2026-11-02 08:42:26,831 INFO 'ME3 BM9' [nonoverlap]: n_obs=3774 | CT: es1=0.0381  es2=0.0371  es3=0.0341  es4=0.0333  es5=0.0319  es6=0.0311  var=0.0313
+2026-11-02 08:42:26,856 INFO 'ME3 BM9' [overlap]: n_obs=3756 | CT: es1=0.0914  es2=0.0900  es3=0.0872  es4=0.0862  es5=0.0850  es6=0.0840  var=0.0818
+2026-11-02 08:42:26,856 INFO --- FF portfolio: 'ME3 BM10' ---
+2026-11-02 08:42:26,910 INFO 'ME3 BM10' [nonoverlap]: n_obs=3774 | CT: es1=0.0411  es2=0.0399  es3=0.0369  es4=0.0359  es5=0.0343  es6=0.0335  var=0.0339
+2026-11-02 08:42:26,934 INFO 'ME3 BM10' [overlap]: n_obs=3756 | CT: es1=0.0870  es2=0.0858  es3=0.0830  es4=0.0820  es5=0.0808  es6=0.0798  var=0.0776
+2026-11-02 08:42:26,934 INFO --- FF portfolio: 'ME4 BM1' ---
+2026-11-02 08:42:26,951 INFO 'ME4 BM1' [nonoverlap]: n_obs=3774 | CT: es1=0.0409  es2=0.0397  es3=0.0367  es4=0.0359  es5=0.0345  es6=0.0337  var=0.0347
+2026-11-02 08:42:27,017 INFO 'ME4 BM1' [overlap]: n_obs=3756 | CT: es1=0.0872  es2=0.0860  es3=0.0836  es4=0.0828  es5=0.0818  es6=0.0810  var=0.0800
+2026-11-02 08:42:27,017 INFO --- FF portfolio: 'ME4 BM2' ---
+2026-11-02 08:42:27,030 INFO 'ME4 BM2' [nonoverlap]: n_obs=3774 | CT: es1=0.0415  es2=0.0403  es3=0.0373  es4=0.0365  es5=0.0351  es6=0.0343  var=0.0351
+2026-11-02 08:42:27,104 INFO 'ME4 BM2' [overlap]: n_obs=3756 | CT: es1=0.0920  es2=0.0906  es3=0.0878  es4=0.0868  es5=0.0854  es6=0.0844  var=0.0820
+2026-11-02 08:42:27,105 INFO --- FF portfolio: 'ME4 BM3' ---
+2026-11-02 08:42:27,135 INFO 'ME4 BM3' [nonoverlap]: n_obs=3774 | CT: es1=0.0389  es2=0.0379  es3=0.0353  es4=0.0345  es5=0.0331  es6=0.0323  var=0.0323
+2026-11-02 08:42:27,159 INFO 'ME4 BM3' [overlap]: n_obs=3756 | CT: es1=0.0870  es2=0.0856  es3=0.0830  es4=0.0820  es5=0.0806  es6=0.0796  var=0.0774
+2026-11-02 08:42:27,159 INFO --- FF portfolio: 'ME4 BM4' ---
+2026-11-02 08:42:27,209 INFO 'ME4 BM4' [nonoverlap]: n_obs=3774 | CT: es1=0.0415  es2=0.0403  es3=0.0375  es4=0.0365  es5=0.0353  es6=0.0345  var=0.0343
+2026-11-02 08:42:27,231 INFO 'ME4 BM4' [overlap]: n_obs=3756 | CT: es1=0.0936  es2=0.0924  es3=0.0896  es4=0.0886  es5=0.0874  es6=0.0864  var=0.0842
+2026-11-02 08:42:27,231 INFO --- FF portfolio: 'ME4 BM5' ---
+2026-11-02 08:42:27,245 INFO 'ME4 BM5' [nonoverlap]: n_obs=3774 | CT: es1=0.0389  es2=0.0377  es3=0.0345  es4=0.0337  es5=0.0321  es6=0.0311  var=0.0327
+2026-11-02 08:42:27,313 INFO 'ME4 BM5' [overlap]: n_obs=3756 | CT: es1=0.0914  es2=0.0902  es3=0.0874  es4=0.0864  es5=0.0850  es6=0.0840  var=0.0836
+2026-11-02 08:42:27,314 INFO --- FF portfolio: 'ME4 BM6' ---
+2026-11-02 08:42:27,327 INFO 'ME4 BM6' [nonoverlap]: n_obs=3774 | CT: es1=0.0407  es2=0.0395  es3=0.0357  es4=0.0349  es5=0.0329  es6=0.0321  var=0.0341
+2026-11-02 08:42:27,348 INFO 'ME4 BM6' [overlap]: n_obs=3756 | CT: es1=0.0948  es2=0.0932  es3=0.0904  es4=0.0892  es5=0.0880  es6=0.0868  var=0.0830
+2026-11-02 08:42:27,348 INFO --- FF portfolio: 'ME4 BM7' ---
+2026-11-02 08:42:27,408 INFO 'ME4 BM7' [nonoverlap]: n_obs=3774 | CT: es1=0.0381  es2=0.0369  es3=0.0339  es4=0.0329  es5=0.0313  es6=0.0305  var=0.0305
+2026-11-02 08:42:27,428 INFO 'ME4 BM7' [overlap]: n_obs=3756 | CT: es1=0.0840  es2=0.0828  es3=0.0798  es4=0.0788  es5=0.0774  es6=0.0766  var=0.0740
+2026-11-02 08:42:27,428 INFO --- FF portfolio: 'ME4 BM8' ---
+2026-11-02 08:42:27,441 INFO 'ME4 BM8' [nonoverlap]: n_obs=3774 | CT: es1=0.0421  es2=0.0409  es3=0.0377  es4=0.0369  es5=0.0353  es6=0.0345  var=0.0353
+2026-11-02 08:42:27,515 INFO 'ME4 BM8' [overlap]: n_obs=3756 | CT: es1=0.0960  es2=0.0946  es3=0.0918  es4=0.0908  es5=0.0894  es6=0.0886  var=0.0866
+2026-11-02 08:42:27,515 INFO --- FF portfolio: 'ME4 BM9' ---
+2026-11-02 08:42:27,528 INFO 'ME4 BM9' [nonoverlap]: n_obs=3774 | CT: es1=0.0403  es2=0.0391  es3=0.0357  es4=0.0349  es5=0.0331  es6=0.0323  var=0.0349
+2026-11-02 08:42:27,548 INFO 'ME4 BM9' [overlap]: n_obs=3756 | CT: es1=0.0866  es2=0.0852  es3=0.0826  es4=0.0818  es5=0.0804  es6=0.0796  var=0.0794
+2026-11-02 08:42:27,548 INFO --- FF portfolio: 'ME4 BM10' ---
+2026-11-02 08:42:27,610 INFO 'ME4 BM10' [nonoverlap]: n_obs=3774 | CT: es1=0.0399  es2=0.0387  es3=0.0353  es4=0.0345  es5=0.0327  es6=0.0319  var=0.0355
+2026-11-02 08:42:27,645 INFO 'ME4 BM10' [overlap]: n_obs=3756 | CT: es1=0.0854  es2=0.0842  es3=0.0812  es4=0.0802  es5=0.0788  es6=0.0780  var=0.0772
+2026-11-02 08:42:27,645 INFO --- FF portfolio: 'ME5 BM1' ---
+2026-11-02 08:42:27,703 INFO 'ME5 BM1' [nonoverlap]: n_obs=3774 | CT: es1=0.0399  es2=0.0389  es3=0.0361  es4=0.0353  es5=0.0339  es6=0.0331  var=0.0339
+2026-11-02 08:42:27,723 INFO 'ME5 BM1' [overlap]: n_obs=3756 | CT: es1=0.0852  es2=0.0840  es3=0.0814  es4=0.0804  es5=0.0792  es6=0.0782  var=0.0768
+2026-11-02 08:42:27,723 INFO --- FF portfolio: 'ME5 BM2' ---
+2026-11-02 08:42:27,736 INFO 'ME5 BM2' [nonoverlap]: n_obs=3774 | CT: es1=0.0399  es2=0.0387  es3=0.0359  es4=0.0351  es5=0.0337  es6=0.0329  var=0.0329
+2026-11-02 08:42:27,806 INFO 'ME5 BM2' [overlap]: n_obs=3756 | CT: es1=0.0930  es2=0.0918  es3=0.0890  es4=0.0880  es5=0.0868  es6=0.0858  var=0.0830
+2026-11-02 08:42:27,807 INFO --- FF portfolio: 'ME5 BM3' ---
+2026-11-02 08:42:27,819 INFO 'ME5 BM3' [nonoverlap]: n_obs=3774 | CT: es1=0.0381  es2=0.0369  es3=0.0339  es4=0.0331  es5=0.0315  es6=0.0309  var=0.0331
+2026-11-02 08:42:27,838 INFO 'ME5 BM3' [overlap]: n_obs=3756 | CT: es1=0.0812  es2=0.0800  es3=0.0776  es4=0.0766  es5=0.0756  es6=0.0746  var=0.0702
+2026-11-02 08:42:27,839 INFO --- FF portfolio: 'ME5 BM4' ---
+2026-11-02 08:42:27,901 INFO 'ME5 BM4' [nonoverlap]: n_obs=3774 | CT: es1=0.0417  es2=0.0405  es3=0.0373  es4=0.0365  es5=0.0349  es6=0.0339  var=0.0365
+2026-11-02 08:42:27,923 INFO 'ME5 BM4' [overlap]: n_obs=3756 | CT: es1=0.0960  es2=0.0946  es3=0.0920  es4=0.0910  es5=0.0898  es6=0.0890  var=0.0846
+2026-11-02 08:42:27,923 INFO --- FF portfolio: 'ME5 BM5' ---
+2026-11-02 08:42:27,936 INFO 'ME5 BM5' [nonoverlap]: n_obs=3774 | CT: es1=0.0429  es2=0.0417  es3=0.0381  es4=0.0371  es5=0.0353  es6=0.0343  var=0.0355
+2026-11-02 08:42:28,007 INFO 'ME5 BM5' [overlap]: n_obs=3756 | CT: es1=0.0960  es2=0.0946  es3=0.0916  es4=0.0906  es5=0.0892  es6=0.0882  var=0.0860
+2026-11-02 08:42:28,007 INFO --- FF portfolio: 'ME5 BM6' ---
+2026-11-02 08:42:28,019 INFO 'ME5 BM6' [nonoverlap]: n_obs=3774 | CT: es1=0.0371  es2=0.0359  es3=0.0329  es4=0.0319  es5=0.0303  es6=0.0295  var=0.0305
+2026-11-02 08:42:28,038 INFO 'ME5 BM6' [overlap]: n_obs=3756 | CT: es1=0.0822  es2=0.0808  es3=0.0780  es4=0.0772  es5=0.0758  es6=0.0748  var=0.0744
+2026-11-02 08:42:28,039 INFO --- FF portfolio: 'ME5 BM7' ---
+2026-11-02 08:42:28,102 INFO 'ME5 BM7' [nonoverlap]: n_obs=3774 | CT: es1=0.0415  es2=0.0403  es3=0.0371  es4=0.0361  es5=0.0345  es6=0.0337  var=0.0343
+2026-11-02 08:42:28,122 INFO 'ME5 BM7' [overlap]: n_obs=3756 | CT: es1=0.0908  es2=0.0894  es3=0.0868  es4=0.0858  es5=0.0844  es6=0.0836  var=0.0824
+2026-11-02 08:42:28,123 INFO --- FF portfolio: 'ME5 BM8' ---
+2026-11-02 08:42:28,135 INFO 'ME5 BM8' [nonoverlap]: n_obs=3774 | CT: es1=0.0369  es2=0.0357  es3=0.0325  es4=0.0317  es5=0.0301  es6=0.0293  var=0.0307
+2026-11-02 08:42:28,205 INFO 'ME5 BM8' [overlap]: n_obs=3756 | CT: es1=0.0916  es2=0.0904  es3=0.0876  es4=0.0868  es5=0.0854  es6=0.0844  var=0.0820
+2026-11-02 08:42:28,205 INFO --- FF portfolio: 'ME5 BM9' ---
+2026-11-02 08:42:28,223 INFO 'ME5 BM9' [nonoverlap]: n_obs=3774 | CT: es1=0.0387  es2=0.0373  es3=0.0333  es4=0.0323  es5=0.0303  es6=0.0293  var=0.0331
+2026-11-02 08:42:28,252 INFO 'ME5 BM9' [overlap]: n_obs=3756 | CT: es1=0.0954  es2=0.0940  es3=0.0912  es4=0.0902  es5=0.0888  es6=0.0878  var=0.0852
+2026-11-02 08:42:28,252 INFO --- FF portfolio: 'ME5 BM10' ---
+2026-11-02 08:42:28,311 INFO 'ME5 BM10' [nonoverlap]: n_obs=3774 | CT: es1=0.0393  es2=0.0381  es3=0.0351  es4=0.0343  es5=0.0329  es6=0.0319  var=0.0321
+2026-11-02 08:42:28,340 INFO 'ME5 BM10' [overlap]: n_obs=3756 | CT: es1=0.0770  es2=0.0758  es3=0.0734  es4=0.0726  es5=0.0716  es6=0.0708  var=0.0686
+2026-11-02 08:42:28,340 INFO --- FF portfolio: 'ME6 BM1' ---
+2026-11-02 08:42:28,358 INFO 'ME6 BM1' [nonoverlap]: n_obs=3774 | CT: es1=0.0437  es2=0.0425  es3=0.0397  es4=0.0389  es5=0.0375  es6=0.0367  var=0.0369
+2026-11-02 08:42:28,425 INFO 'ME6 BM1' [overlap]: n_obs=3756 | CT: es1=0.0928  es2=0.0914  es3=0.0886  es4=0.0876  es5=0.0864  es6=0.0854  var=0.0842
+2026-11-02 08:42:28,425 INFO --- FF portfolio: 'ME6 BM2' ---
+2026-11-02 08:42:28,438 INFO 'ME6 BM2' [nonoverlap]: n_obs=3774 | CT: es1=0.0417  es2=0.0405  es3=0.0377  es4=0.0369  es5=0.0357  es6=0.0349  var=0.0335
+2026-11-02 08:42:28,457 INFO 'ME6 BM2' [overlap]: n_obs=3756 | CT: es1=0.0822  es2=0.0810  es3=0.0788  es4=0.0778  es5=0.0768  es6=0.0760  var=0.0724
+2026-11-02 08:42:28,458 INFO --- FF portfolio: 'ME6 BM3' ---
+2026-11-02 08:42:28,508 INFO 'ME6 BM3' [nonoverlap]: n_obs=3774 | CT: es1=0.0395  es2=0.0383  es3=0.0357  es4=0.0349  es5=0.0335  es6=0.0329  var=0.0337
+2026-11-02 08:42:28,528 INFO 'ME6 BM3' [overlap]: n_obs=3756 | CT: es1=0.0806  es2=0.0792  es3=0.0764  es4=0.0756  es5=0.0742  es6=0.0732  var=0.0716
+2026-11-02 08:42:28,528 INFO --- FF portfolio: 'ME6 BM4' ---
+2026-11-02 08:42:28,541 INFO 'ME6 BM4' [nonoverlap]: n_obs=3774 | CT: es1=0.0419  es2=0.0405  es3=0.0375  es4=0.0365  es5=0.0351  es6=0.0341  var=0.0339
+2026-11-02 08:42:28,563 INFO 'ME6 BM4' [overlap]: n_obs=3756 | CT: es1=0.0992  es2=0.0976  es3=0.0940  es4=0.0930  es5=0.0912  es6=0.0902  var=0.0876
+2026-11-02 08:42:28,563 INFO --- FF portfolio: 'ME6 BM5' ---
+2026-11-02 08:42:28,606 INFO 'ME6 BM5' [nonoverlap]: n_obs=3774 | CT: es1=0.0389  es2=0.0377  es3=0.0349  es4=0.0341  es5=0.0327  es6=0.0319  var=0.0333
+2026-11-02 08:42:28,626 INFO 'ME6 BM5' [overlap]: n_obs=3756 | CT: es1=0.0902  es2=0.0890  es3=0.0866  es4=0.0858  es5=0.0846  es6=0.0838  var=0.0812
+2026-11-02 08:42:28,626 INFO --- FF portfolio: 'ME6 BM6' ---
+2026-11-02 08:42:28,640 INFO 'ME6 BM6' [nonoverlap]: n_obs=3774 | CT: es1=0.0433  es2=0.0423  es3=0.0391  es4=0.0383  es5=0.0367  es6=0.0359  var=0.0375
+2026-11-02 08:42:28,709 INFO 'ME6 BM6' [overlap]: n_obs=3756 | CT: es1=0.0892  es2=0.0880  es3=0.0856  es4=0.0848  es5=0.0834  es6=0.0826  var=0.0820
+2026-11-02 08:42:28,709 INFO --- FF portfolio: 'ME6 BM7' ---
+2026-11-02 08:42:28,722 INFO 'ME6 BM7' [nonoverlap]: n_obs=3774 | CT: es1=0.0431  es2=0.0417  es3=0.0383  es4=0.0375  es5=0.0357  es6=0.0349  var=0.0375
+2026-11-02 08:42:28,743 INFO 'ME6 BM7' [overlap]: n_obs=3756 | CT: es1=0.0962  es2=0.0948  es3=0.0918  es4=0.0908  es5=0.0894  es6=0.0884  var=0.0862
+2026-11-02 08:42:28,744 INFO --- FF portfolio: 'ME6 BM8' ---
+2026-11-02 08:42:28,806 INFO 'ME6 BM8' [nonoverlap]: n_obs=3774 | CT: es1=0.0427  es2=0.0413  es3=0.0383  es4=0.0373  es5=0.0359  es6=0.0351  var=0.0349
+2026-11-02 08:42:28,828 INFO 'ME6 BM8' [overlap]: n_obs=3756 | CT: es1=0.0994  es2=0.0978  es3=0.0944  es4=0.0934  es5=0.0918  es6=0.0908  var=0.0898
+2026-11-02 08:42:28,828 INFO --- FF portfolio: 'ME6 BM9' ---
+2026-11-02 08:42:28,841 INFO 'ME6 BM9' [nonoverlap]: n_obs=3774 | CT: es1=0.0403  es2=0.0391  es3=0.0361  es4=0.0353  es5=0.0337  es6=0.0329  var=0.0335
+2026-11-02 08:42:28,911 INFO 'ME6 BM9' [overlap]: n_obs=3756 | CT: es1=0.0902  es2=0.0888  es3=0.0860  es4=0.0850  es5=0.0838  es6=0.0828  var=0.0816
+2026-11-02 08:42:28,911 INFO --- FF portfolio: 'ME6 BM10' ---
+2026-11-02 08:42:28,930 INFO 'ME6 BM10' [nonoverlap]: n_obs=3774 | CT: es1=0.0429  es2=0.0417  es3=0.0381  es4=0.0373  es5=0.0355  es6=0.0347  var=0.0383
+2026-11-02 08:42:28,952 INFO 'ME6 BM10' [overlap]: n_obs=3756 | CT: es1=0.0820  es2=0.0808  es3=0.0782  es4=0.0774  es5=0.0762  es6=0.0754  var=0.0714
+2026-11-02 08:42:28,952 INFO --- FF portfolio: 'ME7 BM1' ---
+2026-11-02 08:42:29,013 INFO 'ME7 BM1' [nonoverlap]: n_obs=3774 | CT: es1=0.0409  es2=0.0397  es3=0.0371  es4=0.0363  es5=0.0351  es6=0.0343  var=0.0335
+2026-11-02 08:42:29,036 INFO 'ME7 BM1' [overlap]: n_obs=3756 | CT: es1=0.0780  es2=0.0766  es3=0.0738  es4=0.0730  es5=0.0716  es6=0.0708  var=0.0678
+2026-11-02 08:42:29,037 INFO --- FF portfolio: 'ME7 BM2' ---
+2026-11-02 08:42:29,050 INFO 'ME7 BM2' [nonoverlap]: n_obs=3774 | CT: es1=0.0437  es2=0.0423  es3=0.0395  es4=0.0385  es5=0.0371  es6=0.0363  var=0.0353
+2026-11-02 08:42:29,119 INFO 'ME7 BM2' [overlap]: n_obs=3756 | CT: es1=0.0898  es2=0.0886  es3=0.0860  es4=0.0850  es5=0.0838  es6=0.0830  var=0.0808
+2026-11-02 08:42:29,120 INFO --- FF portfolio: 'ME7 BM3' ---
+2026-11-02 08:42:29,134 INFO 'ME7 BM3' [nonoverlap]: n_obs=3774 | CT: es1=0.0407  es2=0.0395  es3=0.0367  es4=0.0359  es5=0.0345  es6=0.0337  var=0.0341
+2026-11-02 08:42:29,204 INFO 'ME7 BM3' [overlap]: n_obs=3756 | CT: es1=0.0946  es2=0.0932  es3=0.0902  es4=0.0892  es5=0.0878  es6=0.0868  var=0.0856
+2026-11-02 08:42:29,205 INFO --- FF portfolio: 'ME7 BM4' ---
+2026-11-02 08:42:29,218 INFO 'ME7 BM4' [nonoverlap]: n_obs=3774 | CT: es1=0.0431  es2=0.0421  es3=0.0395  es4=0.0387  es5=0.0373  es6=0.0365  var=0.0365
+2026-11-02 08:42:29,239 INFO 'ME7 BM4' [overlap]: n_obs=3756 | CT: es1=0.0924  es2=0.0908  es3=0.0876  es4=0.0866  es5=0.0852  es6=0.0840  var=0.0822
+2026-11-02 08:42:29,239 INFO --- FF portfolio: 'ME7 BM5' ---
+2026-11-02 08:42:29,302 INFO 'ME7 BM5' [nonoverlap]: n_obs=3774 | CT: es1=0.0409  es2=0.0397  es3=0.0367  es4=0.0359  es5=0.0345  es6=0.0335  var=0.0335
+2026-11-02 08:42:29,324 INFO 'ME7 BM5' [overlap]: n_obs=3756 | CT: es1=0.0992  es2=0.0978  es3=0.0950  es4=0.0940  es5=0.0928  es6=0.0918  var=0.0898
+2026-11-02 08:42:29,324 INFO --- FF portfolio: 'ME7 BM6' ---
+2026-11-02 08:42:29,337 INFO 'ME7 BM6' [nonoverlap]: n_obs=3774 | CT: es1=0.0399  es2=0.0389  es3=0.0359  es4=0.0351  es5=0.0335  es6=0.0329  var=0.0351
+2026-11-02 08:42:29,408 INFO 'ME7 BM6' [overlap]: n_obs=3756 | CT: es1=0.0928  es2=0.0914  es3=0.0882  es4=0.0872  es5=0.0856  es6=0.0846  var=0.0824
+2026-11-02 08:42:29,408 INFO --- FF portfolio: 'ME7 BM7' ---
+2026-11-02 08:42:29,422 INFO 'ME7 BM7' [nonoverlap]: n_obs=3774 | CT: es1=0.0437  es2=0.0425  es3=0.0393  es4=0.0385  es5=0.0367  es6=0.0359  var=0.0379
+2026-11-02 08:42:29,445 INFO 'ME7 BM7' [overlap]: n_obs=3756 | CT: es1=0.0990  es2=0.0976  es3=0.0946  es4=0.0938  es5=0.0922  es6=0.0914  var=0.0898
+2026-11-02 08:42:29,445 INFO --- FF portfolio: 'ME7 BM8' ---
+2026-11-02 08:42:29,507 INFO 'ME7 BM8' [nonoverlap]: n_obs=3774 | CT: es1=0.0425  es2=0.0413  es3=0.0379  es4=0.0371  es5=0.0355  es6=0.0347  var=0.0365
+2026-11-02 08:42:29,533 INFO 'ME7 BM8' [overlap]: n_obs=3756 | CT: es1=0.1066  es2=0.1052  es3=0.1024  es4=0.1014  es5=0.1000  es6=0.0990  var=0.0964
+2026-11-02 08:42:29,533 INFO --- FF portfolio: 'ME7 BM9' ---
+2026-11-02 08:42:29,546 INFO 'ME7 BM9' [nonoverlap]: n_obs=3774 | CT: es1=0.0411  es2=0.0399  es3=0.0365  es4=0.0355  es5=0.0339  es6=0.0331  var=0.0351
+2026-11-02 08:42:29,617 INFO 'ME7 BM9' [overlap]: n_obs=3756 | CT: es1=0.0984  es2=0.0970  es3=0.0938  es4=0.0928  es5=0.0912  es6=0.0902  var=0.0882
+2026-11-02 08:42:29,617 INFO --- FF portfolio: 'ME7 BM10' ---
+2026-11-02 08:42:29,630 INFO 'ME7 BM10' [nonoverlap]: n_obs=3774 | CT: es1=0.0397  es2=0.0385  es3=0.0353  es4=0.0345  es5=0.0331  es6=0.0323  var=0.0361
+2026-11-02 08:42:29,649 INFO 'ME7 BM10' [overlap]: n_obs=3756 | CT: es1=0.0766  es2=0.0754  es3=0.0728  es4=0.0720  es5=0.0708  es6=0.0698  var=0.0674
+2026-11-02 08:42:29,649 INFO --- FF portfolio: 'ME8 BM1' ---
+2026-11-02 08:42:29,712 INFO 'ME8 BM1' [nonoverlap]: n_obs=3774 | CT: es1=0.0411  es2=0.0399  es3=0.0373  es4=0.0365  es5=0.0351  es6=0.0345  var=0.0347
+2026-11-02 08:42:29,734 INFO 'ME8 BM1' [overlap]: n_obs=3756 | CT: es1=0.0820  es2=0.0808  es3=0.0782  es4=0.0774  es5=0.0762  es6=0.0754  var=0.0732
+2026-11-02 08:42:29,735 INFO --- FF portfolio: 'ME8 BM2' ---
+2026-11-02 08:42:29,748 INFO 'ME8 BM2' [nonoverlap]: n_obs=3774 | CT: es1=0.0421  es2=0.0409  es3=0.0381  es4=0.0373  es5=0.0359  es6=0.0351  var=0.0361
+2026-11-02 08:42:29,815 INFO 'ME8 BM2' [overlap]: n_obs=3756 | CT: es1=0.0902  es2=0.0888  es3=0.0856  es4=0.0846  es5=0.0828  es6=0.0818  var=0.0822
+2026-11-02 08:42:29,816 INFO --- FF portfolio: 'ME8 BM3' ---
+2026-11-02 08:42:29,829 INFO 'ME8 BM3' [nonoverlap]: n_obs=3774 | CT: es1=0.0429  es2=0.0419  es3=0.0393  es4=0.0383  es5=0.0371  es6=0.0363  var=0.0355
+2026-11-02 08:42:29,850 INFO 'ME8 BM3' [overlap]: n_obs=3756 | CT: es1=0.0900  es2=0.0884  es3=0.0852  es4=0.0842  es5=0.0826  es6=0.0814  var=0.0780
+2026-11-02 08:42:29,850 INFO --- FF portfolio: 'ME8 BM4' ---
+2026-11-02 08:42:29,908 INFO 'ME8 BM4' [nonoverlap]: n_obs=3774 | CT: es1=0.0405  es2=0.0393  es3=0.0363  es4=0.0355  es5=0.0341  es6=0.0331  var=0.0331
+2026-11-02 08:42:29,932 INFO 'ME8 BM4' [overlap]: n_obs=3756 | CT: es1=0.0934  es2=0.0920  es3=0.0890  es4=0.0880  es5=0.0868  es6=0.0858  var=0.0832
+2026-11-02 08:42:29,933 INFO --- FF portfolio: 'ME8 BM5' ---
+2026-11-02 08:42:29,945 INFO 'ME8 BM5' [nonoverlap]: n_obs=3774 | CT: es1=0.0377  es2=0.0367  es3=0.0343  es4=0.0335  es5=0.0323  es6=0.0315  var=0.0323
+2026-11-02 08:42:30,014 INFO 'ME8 BM5' [overlap]: n_obs=3756 | CT: es1=0.0762  es2=0.0750  es3=0.0724  es4=0.0716  es5=0.0704  es6=0.0696  var=0.0686
+2026-11-02 08:42:30,015 INFO --- FF portfolio: 'ME8 BM6' ---
+2026-11-02 08:42:30,027 INFO 'ME8 BM6' [nonoverlap]: n_obs=3774 | CT: es1=0.0391  es2=0.0381  es3=0.0353  es4=0.0345  es5=0.0333  es6=0.0325  var=0.0333
+2026-11-02 08:42:30,049 INFO 'ME8 BM6' [overlap]: n_obs=3756 | CT: es1=0.0936  es2=0.0922  es3=0.0888  es4=0.0876  es5=0.0860  es6=0.0850  var=0.0848
+2026-11-02 08:42:30,049 INFO --- FF portfolio: 'ME8 BM7' ---
+2026-11-02 08:42:30,114 INFO 'ME8 BM7' [nonoverlap]: n_obs=3774 | CT: es1=0.0417  es2=0.0403  es3=0.0371  es4=0.0361  es5=0.0345  es6=0.0337  var=0.0349
+2026-11-02 08:42:30,136 INFO 'ME8 BM7' [overlap]: n_obs=3756 | CT: es1=0.0994  es2=0.0982  es3=0.0958  es4=0.0950  es5=0.0938  es6=0.0930  var=0.0928
+2026-11-02 08:42:30,136 INFO --- FF portfolio: 'ME8 BM8' ---
+2026-11-02 08:42:30,150 INFO 'ME8 BM8' [nonoverlap]: n_obs=3774 | CT: es1=0.0455  es2=0.0443  es3=0.0413  es4=0.0403  es5=0.0389  es6=0.0381  var=0.0381
+2026-11-02 08:42:30,224 INFO 'ME8 BM8' [overlap]: n_obs=3756 | CT: es1=0.1008  es2=0.0994  es3=0.0966  es4=0.0956  es5=0.0940  es6=0.0932  var=0.0922
+2026-11-02 08:42:30,224 INFO --- FF portfolio: 'ME8 BM9' ---
+2026-11-02 08:42:30,238 INFO 'ME8 BM9' [nonoverlap]: n_obs=3774 | CT: es1=0.0472  es2=0.0458  es3=0.0425  es4=0.0415  es5=0.0397  es6=0.0387  var=0.0385
+2026-11-02 08:42:30,310 INFO 'ME8 BM9' [overlap]: n_obs=3756 | CT: es1=0.1004  es2=0.0990  es3=0.0960  es4=0.0950  es5=0.0936  es6=0.0926  var=0.0910
+2026-11-02 08:42:30,310 INFO --- FF portfolio: 'ME8 BM10' ---
+2026-11-02 08:42:30,324 INFO 'ME8 BM10' [nonoverlap]: n_obs=3774 | CT: es1=0.0407  es2=0.0395  es3=0.0361  es4=0.0351  es5=0.0333  es6=0.0325  var=0.0347
+2026-11-02 08:42:30,345 INFO 'ME8 BM10' [overlap]: n_obs=3756 | CT: es1=0.0832  es2=0.0820  es3=0.0796  es4=0.0786  es5=0.0776  es6=0.0768  var=0.0732
+2026-11-02 08:42:30,345 INFO --- FF portfolio: 'ME9 BM1' ---
+2026-11-02 08:42:30,412 INFO 'ME9 BM1' [nonoverlap]: n_obs=3774 | CT: es1=0.0433  es2=0.0421  es3=0.0393  es4=0.0385  es5=0.0371  es6=0.0361  var=0.0363
+2026-11-02 08:42:30,439 INFO 'ME9 BM1' [overlap]: n_obs=3756 | CT: es1=0.0838  es2=0.0824  es3=0.0798  es4=0.0788  es5=0.0776  es6=0.0766  var=0.0734
+2026-11-02 08:42:30,439 INFO --- FF portfolio: 'ME9 BM2' ---
+2026-11-02 08:42:30,455 INFO 'ME9 BM2' [nonoverlap]: n_obs=3774 | CT: es1=0.0429  es2=0.0419  es3=0.0391  es4=0.0383  es5=0.0369  es6=0.0361  var=0.0381
+2026-11-02 08:42:30,522 INFO 'ME9 BM2' [overlap]: n_obs=3756 | CT: es1=0.0840  es2=0.0828  es3=0.0800  es4=0.0790  es5=0.0776  es6=0.0766  var=0.0736
+2026-11-02 08:42:30,523 INFO --- FF portfolio: 'ME9 BM3' ---
+2026-11-02 08:42:30,541 INFO 'ME9 BM3' [nonoverlap]: n_obs=3774 | CT: es1=0.0407  es2=0.0397  es3=0.0369  es4=0.0359  es5=0.0345  es6=0.0337  var=0.0337
+2026-11-02 08:42:30,610 INFO 'ME9 BM3' [overlap]: n_obs=3756 | CT: es1=0.0946  es2=0.0932  es3=0.0904  es4=0.0894  es5=0.0880  es6=0.0870  var=0.0842
+2026-11-02 08:42:30,611 INFO --- FF portfolio: 'ME9 BM4' ---
+2026-11-02 08:42:30,629 INFO 'ME9 BM4' [nonoverlap]: n_obs=3774 | CT: es1=0.0411  es2=0.0399  es3=0.0371  es4=0.0363  es5=0.0351  es6=0.0343  var=0.0349
+2026-11-02 08:42:30,652 INFO 'ME9 BM4' [overlap]: n_obs=3756 | CT: es1=0.0818  es2=0.0802  es3=0.0772  es4=0.0762  es5=0.0748  es6=0.0738  var=0.0720
+2026-11-02 08:42:30,653 INFO --- FF portfolio: 'ME9 BM5' ---
+2026-11-02 08:42:30,713 INFO 'ME9 BM5' [nonoverlap]: n_obs=3774 | CT: es1=0.0429  es2=0.0417  es3=0.0387  es4=0.0377  es5=0.0363  es6=0.0355  var=0.0357
+2026-11-02 08:42:30,742 INFO 'ME9 BM5' [overlap]: n_obs=3756 | CT: es1=0.0910  es2=0.0896  es3=0.0868  es4=0.0856  es5=0.0844  es6=0.0834  var=0.0790
+2026-11-02 08:42:30,743 INFO --- FF portfolio: 'ME9 BM6' ---
+2026-11-02 08:42:30,803 INFO 'ME9 BM6' [nonoverlap]: n_obs=3774 | CT: es1=0.0399  es2=0.0387  es3=0.0355  es4=0.0347  es5=0.0333  es6=0.0325  var=0.0335
+2026-11-02 08:42:30,827 INFO 'ME9 BM6' [overlap]: n_obs=3756 | CT: es1=0.0832  es2=0.0822  es3=0.0800  es4=0.0792  es5=0.0782  es6=0.0774  var=0.0746
+2026-11-02 08:42:30,827 INFO --- FF portfolio: 'ME9 BM7' ---
+2026-11-02 08:42:30,850 INFO 'ME9 BM7' [nonoverlap]: n_obs=3774 | CT: es1=0.0433  es2=0.0421  es3=0.0389  es4=0.0379  es5=0.0365  es6=0.0357  var=0.0385
+2026-11-02 08:42:30,924 INFO 'ME9 BM7' [overlap]: n_obs=3756 | CT: es1=0.0948  es2=0.0936  es3=0.0910  es4=0.0902  es5=0.0890  es6=0.0882  var=0.0870
+2026-11-02 08:42:30,924 INFO --- FF portfolio: 'ME9 BM8' ---
+2026-11-02 08:42:30,954 INFO 'ME9 BM8' [nonoverlap]: n_obs=3774 | CT: es1=0.0417  es2=0.0405  es3=0.0375  es4=0.0365  es5=0.0351  es6=0.0343  var=0.0345
+2026-11-02 08:42:31,030 INFO 'ME9 BM8' [overlap]: n_obs=3756 | CT: es1=0.0972  es2=0.0960  es3=0.0930  es4=0.0920  es5=0.0904  es6=0.0896  var=0.0884
+2026-11-02 08:42:31,031 INFO --- FF portfolio: 'ME9 BM9' ---
+2026-11-02 08:42:31,057 INFO 'ME9 BM9' [nonoverlap]: n_obs=3774 | CT: es1=0.0421  es2=0.0409  es3=0.0379  es4=0.0371  es5=0.0357  es6=0.0347  var=0.0363
+2026-11-02 08:42:31,107 INFO 'ME9 BM9' [overlap]: n_obs=3756 | CT: es1=0.0960  es2=0.0944  es3=0.0910  es4=0.0898  es5=0.0884  es6=0.0872  var=0.0848
+2026-11-02 08:42:31,107 INFO --- FF portfolio: 'BIG LoBM' ---
+2026-11-02 08:42:31,121 INFO 'BIG LoBM' [nonoverlap]: n_obs=3774 | CT: es1=0.0460  es2=0.0449  es3=0.0419  es4=0.0411  es5=0.0397  es6=0.0389  var=0.0381
+2026-11-02 08:42:31,150 INFO 'BIG LoBM' [overlap]: n_obs=3756 | CT: es1=0.0736  es2=0.0724  es3=0.0698  es4=0.0688  es5=0.0676  es6=0.0666  var=0.0634
+2026-11-02 08:42:31,150 INFO --- FF portfolio: 'ME10 BM2' ---
+2026-11-02 08:42:31,203 INFO 'ME10 BM2' [nonoverlap]: n_obs=3774 | CT: es1=0.0421  es2=0.0409  es3=0.0381  es4=0.0373  es5=0.0359  es6=0.0351  var=0.0345
+2026-11-02 08:42:31,230 INFO 'ME10 BM2' [overlap]: n_obs=3756 | CT: es1=0.0738  es2=0.0724  es3=0.0694  es4=0.0684  es5=0.0670  es6=0.0662  var=0.0634
+2026-11-02 08:42:31,231 INFO --- FF portfolio: 'ME10 BM3' ---
+2026-11-02 08:42:31,246 INFO 'ME10 BM3' [nonoverlap]: n_obs=3774 | CT: es1=0.0433  es2=0.0421  es3=0.0387  es4=0.0379  es5=0.0361  es6=0.0353  var=0.0371
+2026-11-02 08:42:31,308 INFO 'ME10 BM3' [overlap]: n_obs=3756 | CT: es1=0.0872  es2=0.0858  es3=0.0832  es4=0.0822  es5=0.0810  es6=0.0800  var=0.0774
+2026-11-02 08:42:31,309 INFO --- FF portfolio: 'ME10 BM4' ---
+2026-11-02 08:42:31,322 INFO 'ME10 BM4' [nonoverlap]: n_obs=3774 | CT: es1=0.0429  es2=0.0417  es3=0.0387  es4=0.0379  es5=0.0363  es6=0.0355  var=0.0361
+2026-11-02 08:42:31,342 INFO 'ME10 BM4' [overlap]: n_obs=3756 | CT: es1=0.0864  es2=0.0852  es3=0.0828  es4=0.0820  es5=0.0810  es6=0.0802  var=0.0782
+2026-11-02 08:42:31,343 INFO --- FF portfolio: 'ME10 BM5' ---
+2026-11-02 08:42:31,403 INFO 'ME10 BM5' [nonoverlap]: n_obs=3774 | CT: es1=0.0421  es2=0.0409  es3=0.0377  es4=0.0367  es5=0.0351  es6=0.0343  var=0.0363
+2026-11-02 08:42:31,425 INFO 'ME10 BM5' [overlap]: n_obs=3756 | CT: es1=0.0924  es2=0.0910  es3=0.0880  es4=0.0870  es5=0.0856  es6=0.0846  var=0.0822
+2026-11-02 08:42:31,425 INFO --- FF portfolio: 'ME10 BM6' ---
+2026-11-02 08:42:31,439 INFO 'ME10 BM6' [nonoverlap]: n_obs=3774 | CT: es1=0.0435  es2=0.0425  es3=0.0397  es4=0.0389  es5=0.0375  es6=0.0367  var=0.0379
+2026-11-02 08:42:31,510 INFO 'ME10 BM6' [overlap]: n_obs=3756 | CT: es1=0.0916  es2=0.0904  es3=0.0880  es4=0.0872  es5=0.0860  es6=0.0852  var=0.0854
+2026-11-02 08:42:31,510 INFO --- FF portfolio: 'ME10 BM7' ---
+2026-11-02 08:42:31,523 INFO 'ME10 BM7' [nonoverlap]: n_obs=3774 | CT: es1=0.0447  es2=0.0435  es3=0.0403  es4=0.0395  es5=0.0379  es6=0.0371  var=0.0377
+2026-11-02 08:42:31,544 INFO 'ME10 BM7' [overlap]: n_obs=3756 | CT: es1=0.0870  es2=0.0856  es3=0.0826  es4=0.0816  es5=0.0802  es6=0.0792  var=0.0766
+2026-11-02 08:42:31,544 INFO --- FF portfolio: 'ME10 BM8' ---
+2026-11-02 08:42:31,606 INFO 'ME10 BM8' [nonoverlap]: n_obs=3774 | CT: es1=0.0405  es2=0.0393  es3=0.0365  es4=0.0357  es5=0.0341  es6=0.0333  var=0.0345
+2026-11-02 08:42:31,625 INFO 'ME10 BM8' [overlap]: n_obs=3756 | CT: es1=0.0818  es2=0.0808  es3=0.0784  es4=0.0776  es5=0.0764  es6=0.0756  var=0.0758
+2026-11-02 08:42:31,626 INFO --- FF portfolio: 'ME10 BM9' ---
+2026-11-02 08:42:31,639 INFO 'ME10 BM9' [nonoverlap]: n_obs=3774 | CT: es1=0.0441  es2=0.0429  es3=0.0399  es4=0.0389  es5=0.0375  es6=0.0367  var=0.0385
+2026-11-02 08:42:31,708 INFO 'ME10 BM9' [overlap]: n_obs=3756 | CT: es1=0.0802  es2=0.0790  es3=0.0764  es4=0.0754  es5=0.0742  es6=0.0732  var=0.0700
+2026-11-02 08:42:31,709 INFO --- FF portfolio: 'BIG HiBM' ---
+2026-11-02 08:42:31,722 INFO 'BIG HiBM' [nonoverlap]: n_obs=3774 | CT: es1=0.0468  es2=0.0456  es3=0.0421  es4=0.0413  es5=0.0393  es6=0.0385  var=0.0413
+2026-11-02 08:42:31,751 INFO 'BIG HiBM' [overlap]: n_obs=3756 | CT: es1=0.0898  es2=0.0884  es3=0.0852  es4=0.0842  es5=0.0826  es6=0.0816  var=0.0804
+2026-11-02 08:42:31,803 INFO Saved CT tables: results/exp2_ct_nonoverlap.csv, results/exp2_ct_overlap.csv
+2026-11-02 08:42:32,573 INFO Saved results/exp2_ct_risk_factors.png
+2026-11-02 08:42:32,897 INFO Saved results/exp2_ct_ff_portfolios.png
+2026-11-02 08:42:32,897 INFO exp2 completed in 0.2 min
+2026-11-02 08:42:32,897 INFO === CT summary (non-overlapping) ===
+2026-11-02 08:42:32,898 INFO   S&P 500: es1=0.0449  es2=0.0437  es3=0.0411  es4=0.0401  es5=0.0389  es6=0.0379  var=0.0365
+2026-11-02 08:42:32,898 INFO   US 10Y Note: es1=0.0366  es2=0.0354  es3=0.0324  es4=0.0316  es5=0.0300  es6=0.0292  var=0.0312
+2026-11-02 08:42:32,898 INFO === CT summary (overlapping) ===
+2026-11-02 08:42:32,899 INFO   S&P 500: es1=0.0884  es2=0.0870  es3=0.0844  es4=0.0834  es5=0.0822  es6=0.0812  var=0.0790
+2026-11-02 08:42:32,899 INFO   US 10Y Note: es1=0.0756  es2=0.0742  es3=0.0704  es4=0.0692  es5=0.0674  es6=0.0662  var=0.0664

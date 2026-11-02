@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.0
+scipy>=1.14
+matplotlib
+seaborn
+arch>=5.6
+yfinance>=0.2
+pandas-datareader>=0.10
+requests
+python-dotenv
+pytest
